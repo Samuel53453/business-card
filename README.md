@@ -1,19 +1,39 @@
-# Getting Started
-Install the dependencies and run the project
-```
-npm install
-npm start
-```
+# 💼 Business Card
 
-Head over to https://vitejs.dev/ to learn more about configuring vite
-## About Scrimba
+A simple digital business card built with **HTML and CSS**.
+This project displays a personal profile with a photo, name, role, and location using a clean card layout.
 
-At Scrimba our goal is to create the best possible coding school at the cost of a gym membership! 💜
-If we succeed with this, it will give anyone who wants to become a software developer a realistic shot at succeeding, regardless of where they live and the size of their wallets 🎉
-The Fullstack Developer Path aims to teach you everything you need to become a Junior Developer, or you could take a deep-dive with one of our advanced courses 🚀
+The project was created as part of the **Scrimba Fullstack Developer Path** to practice fundamental HTML structure and CSS styling.
 
-- [Our courses](https://scrimba.com/courses)
-- [The Frontend Career Path](https://scrimba.com/fullstack-path-c0fullstack)
-- [Become a Scrimba Pro member](https://scrimba.com/pricing)
+## 🛠 Technologies Used
 
-Happy Coding!
+* HTML
+* CSS
+
+## ✨ Features
+
+* Clean digital business card layout
+* Profile image with descriptive `alt` text
+* Styled typography and color palette
+* Flexbox layout for aligning elements
+
+## 🧠 What I Learned
+
+While building this project, I practiced several fundamental web development concepts:
+
+* **Image `alt` attributes** – Learned the importance of adding alternative text to images for accessibility.
+* **Flex child containers** – Practiced structuring elements using Flexbox for alignment and layout.
+* **CSS inheritance** – Understood how styles from parent elements can be inherited by child elements.
+* **CSS shorthand properties** – Used shorthand for properties like `margin`, `padding`, and `border` to write cleaner CSS.
+* **Web-safe fonts** – Explored fonts that are widely supported across browsers.
+* **Color palettes** – Practiced selecting and applying consistent colors to improve visual design.
+
+## 🚀 Running the Project
+
+1. Clone the repository
+2. Open the project folder
+3. Open `index.html` in your browser
+
+---
+
+This project helped strengthen my understanding of **basic HTML structure, CSS styling, and Flexbox layout**.
